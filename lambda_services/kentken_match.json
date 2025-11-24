@@ -4,7 +4,31 @@
   "endpoints": [
     {
       "testQueries": [],
-      "lookups": [],
+      "lookups": [
+        {
+          "datasetRef": "crm_and_web_history_enriched_copy",
+          "packagingType": "BUNDLED_TOCONNECTION",
+          "on": [
+            {
+              "inputLookupKey": null,
+              "resourceLookupCol": "customer_id"
+            }
+          ],
+          "missingLookupKeyBehavior": "IGNORE",
+          "notFoundBehavior": "IGNORE",
+          "multiMatchBehavior": "KEEP_FIRST",
+          "columnsMapping": {
+            "customer_id": "customer_id",
+            "age": "age",
+            "price_first_item_purchased": "price_first_item_purchased",
+            "gender": "gender",
+            "revenue": "revenue",
+            "ip_country": "ip_country",
+            "pages_visited": "pages_visited",
+            "campain": "campain"
+          }
+        }
+      ],
       "id": "match",
       "type": "DATASETS_LOOKUP",
       "tags": [],
@@ -23,7 +47,7 @@
     "queryKeys": [
       {
         "id": "DEFAULT_KEY",
-        "key": "e:AES:X2:d0Mpbr5xINV/nwy+eKG+74NruHq0oMF922KDPfjz46XeeV2c7wa91wtX70uMNzSuZVH4QyzsgDj2ZUBnru0uKY+fSehD5lTy+0FlEAr6LyA\u003d",
+        "key": "e:AES:X2:VRu1eYE2yIYHH+JLkY1rbOmM3rJ7BVRGvxJtRClnDvDOXZqRKcHhuMpWvxz4Q7Ao1f2DYF8zTNWFTB6Sfu+FjrtyauP1gWvK8QhwSXmmW4A\u003d",
         "label": "Default API key",
         "description": null,
         "createdOn": 1763991032260,
