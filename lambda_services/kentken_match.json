@@ -16,7 +16,7 @@
       "lookups": [
         {
           "datasetRef": "crm_and_web_history_enriched_copy",
-          "packagingType": "REFERENCED",
+          "packagingType": "BUNDLED_TOCONNECTION",
           "on": [
             {
               "inputLookupKey": null,
@@ -56,7 +56,7 @@
     "queryKeys": [
       {
         "id": "DEFAULT_KEY",
-        "key": "e:AES:X2:HazUi4sRHErW0IABgXCKW6BdIApDiNQ9mSkiQyyb93jfNHpo98ufVT87QZTgoOdSs9QaqWl8IPLUimChtl4nTrn9WVMqbSp9G3YkNIs5CUs\u003d",
+        "key": "e:AES:X2:UfHE0SyqBWkD5YuaFgLQ3OatNVDeI9L7PiC+iy46P45sD7z2VFXcwsmuYSgU+89K6Kv/1oC08wnbDBtr9EmVuJh2HCidLlq+2KQjdIRF1Ok\u003d",
         "label": "Default API key",
         "description": null,
         "createdOn": 1763991032260,
