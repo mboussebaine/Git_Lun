@@ -28,7 +28,6 @@
           "multiMatchBehavior": "KEEP_FIRST",
           "columnsMapping": {
             "customer_id": "customer_id",
-            "age": "age",
             "price_first_item_purchased": "price_first_item_purchased",
             "gender": "gender",
             "revenue": "revenue",
@@ -56,7 +55,7 @@
     "queryKeys": [
       {
         "id": "DEFAULT_KEY",
-        "key": "e:AES:X2:aYou4KwLfBqd1vYoGNtohR2TmL5ZsvJZagRl0CaReW9p2GlKsxnP3tDXbRpoAAxQPc6xdL7VGCk/CipkaQZT1bUR+bDA3lp+9GFGJ4U66Bk\u003d",
+        "key": "e:AES:X2:s8nTBb1A9E0PgHhe5FcO6GL82jCbQmySrmrSR6SGLsrvpRrHlIk8T1nE9gvVu/x4/Vvr4dlFY3Q+HBDw0+HoV0kjGJrgJqYTguxvw70ku0Y\u003d",
         "label": "Default API key",
         "description": null,
         "createdOn": 1763991032260,
