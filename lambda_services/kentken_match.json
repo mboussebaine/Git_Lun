@@ -1,14 +1,29 @@
 {
   "name": "kentken_match",
   "error": null,
-  "endpoints": [],
+  "endpoints": [
+    {
+      "testQueries": [],
+      "lookups": [],
+      "id": "match",
+      "type": "DATASETS_LOOKUP",
+      "tags": [],
+      "openAPI": {
+        "title": "match",
+        "content": "{\n  \"paths\" : {\n    \"/match/lookup\" : {\n      \"post\" : {\n        \"summary\" : \"match endpoint\",\n        \"description\" : \"Describe what the endpoint call does, what input it takes, what it returns ...\",\n        \"parameters\" : [ {\n          \"in\" : \"body\",\n          \"name\" : \"serviceInputPayload\",\n          \"description\" : \"The input payload for executing the real-time machine learning service.\",\n          \"required\" : true,\n          \"schema\" : {\n            \"$ref\" : \"#/definitions/match_EndpointInput\"\n          }\n        } ],\n        \"responses\" : {\n          \"200\" : {\n            \"description\" : \"The service processed the input correctly and provided a result prediction, if applicable.\",\n            \"schema\" : {\n              \"$ref\" : \"#/definitions/match_EndpointOutput\"\n            }\n          },\n          \"default\" : {\n            \"description\" : \"The service failed to execute due to an error.\",\n            \"schema\" : {\n              \"$ref\" : \"#/definitions/match_ErrorResponse\"\n            }\n          }\n        }\n      }\n    }\n  },\n  \"definitions\" : {\n    \"match_EndpointInput\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"data\" : {\n          \"type\" : \"object\",\n          \"properties\" : {\n            \"stringPropExample\" : {\n              \"type\" : \"string\"\n            },\n            \"intPropExample\" : {\n              \"type\" : \"integer\",\n              \"format\" : \"int32\"\n            },\n            \"doublePropExample\" : {\n              \"type\" : \"number\",\n              \"format\" : \"double\"\n            },\n            \"boolPropExample\" : {\n              \"type\" : \"boolean\"\n            },\n            \"floatPropExample\" : {\n              \"type\" : \"number\",\n              \"format\" : \"float\"\n            }\n          }\n        }\n      }\n    },\n    \"match_EndpointOutput\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"result\" : {\n          \"type\" : \"object\",\n          \"properties\" : {\n            \"OutputPropExample\" : {\n              \"type\" : \"string\"\n            }\n          }\n        }\n      }\n    },\n    \"match_ErrorResponse\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"status_code\" : {\n          \"type\" : \"integer\",\n          \"format\" : \"int32\"\n        },\n        \"message\" : {\n          \"type\" : \"string\"\n        }\n      }\n    }\n  }\n}",
+        "description": "",
+        "enabled": false,
+        "isManual": true
+      }
+    }
+  ],
   "authMethod": "API_KEYS",
   "authRealm": {
     "id": null,
     "queryKeys": [
       {
         "id": "DEFAULT_KEY",
-        "key": "e:AES:X2:adl2vu9qjAUyKPmpEI8LnVSdpG8+25k5Gr8ApLYtqUkXGfGVrrP3KqvMsTMngM6HOxhhIf5Rr4DHQ/bj6RtYfGVsi4aGDYrCjazR/pcNeII\u003d",
+        "key": "e:AES:X2:d0Mpbr5xINV/nwy+eKG+74NruHq0oMF922KDPfjz46XeeV2c7wa91wtX70uMNzSuZVH4QyzsgDj2ZUBnru0uKY+fSehD5lTy+0FlEAr6LyA\u003d",
         "label": "Default API key",
         "description": null,
         "createdOn": 1763991032260,
