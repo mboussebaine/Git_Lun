@@ -55,7 +55,7 @@
     "queryKeys": [
       {
         "id": "DEFAULT_KEY",
-        "key": "e:AES:X2:s8nTBb1A9E0PgHhe5FcO6GL82jCbQmySrmrSR6SGLsrvpRrHlIk8T1nE9gvVu/x4/Vvr4dlFY3Q+HBDw0+HoV0kjGJrgJqYTguxvw70ku0Y\u003d",
+        "key": "e:AES:X2:v1D9gT9KLMS5shsGJLO8IhGp1lNIaIMaiel+RyTm9RUyr2XI81lTWRE/yGs1r3lz5mxCRteWJD8Vb5LUKE1rIT8bUsS0b/KjGuPMWIK14VU\u003d",
         "label": "Default API key",
         "description": null,
         "createdOn": 1763991032260,
