@@ -3,7 +3,16 @@
   "error": null,
   "endpoints": [
     {
-      "testQueries": [],
+      "testQueries": [
+        {
+          "name": "test",
+          "q": {
+            "data": {
+              "customer_id": "5802162c20"
+            }
+          }
+        }
+      ],
       "lookups": [
         {
           "datasetRef": "crm_and_web_history_enriched_copy",
@@ -47,7 +56,7 @@
     "queryKeys": [
       {
         "id": "DEFAULT_KEY",
-        "key": "e:AES:X2:VRu1eYE2yIYHH+JLkY1rbOmM3rJ7BVRGvxJtRClnDvDOXZqRKcHhuMpWvxz4Q7Ao1f2DYF8zTNWFTB6Sfu+FjrtyauP1gWvK8QhwSXmmW4A\u003d",
+        "key": "e:AES:X2:R3qfO4XJNgOW+aEvZ106FlfI/+eKV9Ox8izjgiuhf9Jjf+ASa4FZIsML/+Qt0wGLyhM+uZi5/IjTvmcRBZRe6/2Ebk5f5Swm0gRVBHIVC9Q\u003d",
         "label": "Default API key",
         "description": null,
         "createdOn": 1763991032260,
